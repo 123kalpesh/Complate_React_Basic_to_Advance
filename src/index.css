@@ -1,0 +1,48 @@
+
+.card{
+  height: 50%;
+  width: 50%;
+  border: 2px solid black;
+  
+  text-align: center;
+  padding: 10px;
+  box-shadow: 5px 10px #888888;
+  
+}
+.card img{
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+
+}
+.card .card-title{
+  font-size: 24px;
+  font-weight: bold;
+  margin: 10px 0;
+  
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.card .card-description{
+  font-size: 16px;
+  color: #555555;
+  margin: 10px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  
+}
+.color{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  transition: background-color 0.5s ease;
+  padding: auto;
+  box-sizing: border-box;
+
+} 
+.h1-style{
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+  SHADOW-EFFECT: 3px 3px 5px grey;
+  
+}
