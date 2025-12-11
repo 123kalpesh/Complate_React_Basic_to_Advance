@@ -1,7 +1,8 @@
 //hooks :- They are special functions that let you "hook into" React features.
 //          e.g. useState is a hook that lets you add state to functional components.
 //          useEffect is a hook that lets you perform side effects in functional components.
-//         th
+//         to use react features without writing a class component.
+//          Hooks are prefixed with "use" to indicate that they are hooks.
 
 //import React, { useState, useEffect } from "react"; --- IGNORE ---
 import { useState } from "react";
